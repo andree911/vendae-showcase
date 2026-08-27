@@ -19,7 +19,7 @@ Baixa de estoque é automática a cada pedido pago, com dashboard de vendas.
 
 ## Demo
 
-🔜 em breve — backend da demo já está no ar, frontend em deploy. Login
+🔗 [vendae-ueou.vercel.app](https://vendae-ueou.vercel.app/) — login
 pré-configurado, sem qualquer chave de pagamento real conectada:
 
 - **E-mail:** `demo@vendae.app`
