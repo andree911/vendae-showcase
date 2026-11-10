@@ -4,7 +4,9 @@ SaaS multi-tenant de e-commerce: cada empresa cria sua própria loja,
 catálogo de produtos e checkout, com um painel de plataforma pra
 administrar os tenants e a assinatura de cada um.
 
-> Este é o showcase do projeto legado Vendaê. A evolução atual do produto está em [andree911/azelli](https://github.com/andree911/azelli).`r`n`r`n> O código deste produto é privado (é um SaaS real, com lojas e clientes de
+> Este é o showcase do projeto legado Vendaê. A evolução atual do produto está em [andree911/azelli](https://github.com/andree911/azelli).
+
+> O código deste produto é privado (é um SaaS real, com lojas e clientes de
 > verdade). Este repositório é só a vitrine — a história, as decisões e o
 > link do demo.
 
